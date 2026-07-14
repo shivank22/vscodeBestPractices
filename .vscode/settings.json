@@ -1,0 +1,8 @@
+{
+  "chat.agentFilesLocations": {
+    ".vscode/agents": true
+  },
+  "chat.agentSkillsLocations": {
+    ".vscode/skills": true
+  }
+}
